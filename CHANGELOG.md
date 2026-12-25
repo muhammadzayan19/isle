@@ -6,6 +6,22 @@ All notable changes to Isle are listed here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- **Phone sharing** (GNOME and Windows): an upload that fails to reach the disk is reported instead of saved cut short;
+  a phone that is not allowed no longer keeps sharing open; an allowed browser keeps its access.
+- **Assistant**: API keys and private keys are masked in more places; an opencode sign-in is no longer lost when a
+  sync fails; a command confirmed late is no longer reported as not started; a hung GPU falls back to the processor;
+  and fixes to the refused commands, child processes, file reading and streamed emoji.
+- **Calendar, reminders and pages**: events in time zones with daylight saving can be deleted; "from 7 to 9pm" reads
+  as the evening; a reminder that could not be saved or ticked is no longer lost or hidden.
+- **Services**: fixes to lyrics, covers, usage cards, network, camera and Bluetooth states, agent alerts, clipboard
+  unpinning and Pomodoro rounds.
+- **Windows**: New chat and Undo during an answer no longer leave the island on "Thinking", the startup check no
+  longer stops on some names, and Update starts one install.
+- **Packaging**: Home Manager `settings` can change Isle's defaults, a pre-release `.deb` sorts before its release,
+  and the charge limit covers every battery.
+
 ## [1.9.2] - 2026-12-25
 
 Every small part of the island now moves when you touch it, on GNOME and Windows. Windows gets a System Monitor and a
